@@ -4,7 +4,7 @@
 - Start a new repository in GitHub 
 - Delete a repository in GitHub.
 - Change a repository's name.
-#### To navigate the information in this tutorial, please use the the panel on the right side of the screen or the following table of contents.
+#### To navigate the information in this tutorial, please use the panel on the right side of the screen or the following table of contents.
 
 ### Table of Contents
 1. [What is GitHub and what is it used for?](https://github.com/3494Valyo/GitHub-Wiki/wiki/What-is-GitHub-and-what-is-it-used-for%3F)
