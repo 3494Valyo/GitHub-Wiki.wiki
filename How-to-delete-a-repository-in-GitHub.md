@@ -17,3 +17,6 @@ You need to have a GitHub account and to have created at least one GitHub reposi
 7. Type-in your GitHub password and click on **Confirm your password** in the dialog box that appears
 
 ![](https://github.com/3494Valyo/GitHub-Wiki/blob/master/Image_5.PNG?raw=true)
+
+### Result
+You have now deleted your depository
