@@ -1,7 +1,7 @@
 ###  Summary
 
-In the following table, you will find a list of helpful sources on GitHub. 
-To visit them, simply **click** the Link buttons.
+In the following table, you will find a list of helpful resources on GitHub. 
+To visit them, simply **click** the Link button.
 
 ### GitHub Reference Sources
 
